@@ -1,0 +1,6 @@
+{
+  "name": "Adult Literacy Program – Registration and Progress Tracker",
+  "description": "A responsive community education dashboard for registering village adult learners, tracking daily attendance, monitoring reading, writing, mathematics, and digital literacy progress, and generating programme reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
